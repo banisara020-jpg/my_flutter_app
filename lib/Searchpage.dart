@@ -9,13 +9,46 @@ class Searchpage extends StatefulWidget {
 class _SearchpageState extends State<Searchpage> {
   @override
   Widget build(BuildContext context) {
-    return const Center(
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+    return Scaffold(
+      body: ListView(
         children: [
-          Icon(Icons.search,size: 30,color: Colors.grey,),
-          SizedBox(height: 20,),
-          Text('البحث',style: TextStyle(fontSize: 24,color: Colors.grey),)
+          ListTile(
+
+            leading:Image.asset('image/iphone.jpg' ,width:60 ,
+                height:60)
+
+            ,title: const Text("iphone",style: TextStyle(fontWeight: FontWeight.bold),),
+            subtitle: Text('iphone is the stylist phone ever\n prise : 1000'),
+            isThreeLine: true,
+          ),
+          ListTile(
+            leading: Image.asset('image/pixel.jpg' ,width:60 ,
+                height:60)
+            , title: const Text("pixel",style: TextStyle(fontWeight: FontWeight.bold),),
+            subtitle: Text("pixel is the most featureful phone ever \n price : 800"),
+            isThreeLine: true,
+          ),
+          ListTile(
+            leading: Image.asset('image/laptop.jpg' ,width:60 ,
+                height:60)
+            , title: const Text("Laptop",style: TextStyle(fontWeight: FontWeight.bold),),
+            subtitle: Text("Laptop is the most productive development tool \n prise : 2000"),
+            isThreeLine: true,
+          ),
+          ListTile(
+            leading: Image.asset('image/tablet.jpg' ,width:60 ,
+                height:60)
+            , title: const Text("Tablet",style: TextStyle(fontWeight: FontWeight.bold),),
+            subtitle: Text("Tablet is the most uesful device ever from meeting \n prise : 1500"),
+            isThreeLine: true,
+          ),
+          ListTile(
+            leading: Image.asset('image/pen_drive.jpg' ,width:60 ,
+                height:60)
+            , title: const Text("Pendrive",style: TextStyle(fontWeight: FontWeight.bold),),
+            subtitle: Text("iphone is the stylist phone over \n prise : 100"),
+            isThreeLine: true,
+          ),
         ],
       ),
     );
